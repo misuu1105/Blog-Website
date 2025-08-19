@@ -1,0 +1,85 @@
+a {
+	text-decoration: none; /* removes the underline for anchors */ 
+	color: inherit;
+}
+
+a:visited {
+	color: inherit; /* removes the purple color for visited anchors by inheriting color from parent */
+}
+
+.title {
+	text-align: center;
+	font-size: 40px;
+	margin: 20px;
+	padding: 10px;
+	font-weight: bold;
+}
+
+#menu-bar {
+	display: flex; 
+	flex-wrap: wrap;
+	justify-content: center;
+	margin: 10px auto; /* top and bottom | left and right */
+	border: 3px solid #AAA190;
+	padding: 10px;
+	font-size: 24px;
+}
+
+.menu-item {
+	text-transform: uppercase; 
+	font-size: 18px;
+	text-align: center;
+	margin: 10px 3%; /* top and bottom | left and right */
+	padding: 5px;
+}
+
+.menu-item:hover {
+	color: #C2B280;
+}
+
+.main-page-content {
+	justify-content: center;
+	display: flex;
+	flex-wrap: nowrap;
+	border: 3px solid #AAA190;
+	margin: 5%;	
+}
+
+.welcome-message {	
+ 	margin: 40px;
+	position: relative;
+	font-size: 70px;
+}
+
+.main-description {
+	margin: 40px 30px; /* top and bottom | left and right */
+	font-size: 30px;
+	padding-right: 25px;
+}
+
+.profile-photo {
+	width: 40%;
+	height: 37%;
+	border: 2px solid #AB9C73;
+	border-radius: 4px;
+	margin: 20px 2% 20px auto; /* top | right | bottom | left */
+}
+
+.social-links {
+	position: absolute;
+	bottom: 0; /* the distance between the bottom of the container and the element */
+	font-size: 30px;
+}
+
+.social-links a {
+	margin: 20px;
+}
+
+.social-links a:hover {
+	color: #C2B280;
+}
+
+#footer {
+	text-align: center;
+	margin: 15px;
+}

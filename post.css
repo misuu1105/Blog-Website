@@ -1,0 +1,18 @@
+div {
+	margin: 3% 10%;  /* top and bottom | left and right */
+}
+
+p {
+	text-align: justify;
+	margin: 30px;
+	font-size: 30px;
+}
+
+img {
+	display: block;
+	width: 80%;
+	height: auto;
+	margin: 30px auto; /* top and bottom | left and right */
+	border: 3px solid #36454F; 
+	border-radius: 3px;
+} 
